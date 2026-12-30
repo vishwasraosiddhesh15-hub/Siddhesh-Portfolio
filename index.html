@@ -976,9 +976,11 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')cl()});})();
   function lines(fs){
     var holder=h1.querySelector(".ln > span")||h1,rng=document.createRange(),out=[],sr=stage.getBoundingClientRect();
     rng.selectNodeContents(holder);
+    /* the headline can still be sliding in (route change): measure without its vertical offset */
+    var ty=0;try{ty=new DOMMatrix(getComputedStyle(holder).transform).m42||0}catch(e){}
     var rs=[].slice.call(rng.getClientRects()).filter(function(r){return r.width>4&&r.height>4}).sort(function(a,b){return a.top-b.top||a.left-b.left});
     rs.forEach(function(r){
-      var L=out[out.length-1],top=r.top-sr.top,l=r.left-sr.left,rt=r.right-sr.left;
+      var L=out[out.length-1],top=r.top-sr.top-ty,l=r.left-sr.left,rt=r.right-sr.left;
       if(L&&Math.abs(L.top-top)<fs*.5){L.left=Math.min(L.left,l);L.right=Math.max(L.right,rt)}
       else out.push({top:top,left:l,right:rt});
     });
