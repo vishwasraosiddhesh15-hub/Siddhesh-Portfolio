@@ -24,8 +24,11 @@ nav,.social,.back,.lbx,.xz button,.facts dt,.facts.f5 dt,.cs .cap,.cs .help,.met
 .t-display{font:var(--t-display-weight) var(--t-display-size)/var(--t-display-lh) var(--font)}.t-h1{font:var(--t-h1-weight) var(--t-h1-size)/var(--t-h1-lh) var(--font)}.t-h2{font:var(--t-h2-weight) var(--t-h2-size)/var(--t-h2-lh) var(--font)}.t-body-lg{font:var(--t-body-lg-weight) var(--t-body-lg-size)/var(--t-body-lg-lh) var(--font)}.t-body{font:var(--t-body-weight) var(--t-body-size)/var(--t-body-lh) var(--font)}.t-subtext{font:var(--t-subtext-weight) var(--t-subtext-size)/var(--t-subtext-lh) var(--font)}
 </style>
 <style id="ball-css">
-.stage>.ball{position:absolute;left:0;top:0;z-index:2;width:40px;height:40px;pointer-events:none;opacity:0;transform-origin:50% 100%;will-change:transform,opacity;filter:drop-shadow(0 3px 4px rgba(29,29,31,.22))}
-.stage>.ball svg{display:block;will-change:transform}
+.stage>.ball{position:absolute;left:0;top:0;z-index:2;width:36px;height:36px;margin:0;padding:0;border:0;background:none;font:inherit;pointer-events:none;opacity:0;transform-origin:50% 100%;will-change:transform,opacity;filter:drop-shadow(2px 3px 0 rgba(23,23,23,.14));-webkit-tap-highlight-color:transparent}
+.stage>.ball.rest{pointer-events:auto;cursor:pointer}
+.stage>.ball:focus-visible{outline:2px solid var(--blue,#2447C6);outline-offset:3px;border-radius:50%}
+.stage>.ball svg{display:block;will-change:transform;overflow:visible}
+.bl-eyes,.bl-smile{transition:transform .09s ease-out}
 @media (prefers-reduced-motion:reduce){.stage>.ball{display:none}}
 </style>
 </head><body>
@@ -413,7 +416,7 @@ main#top .intro p{font-weight:450}
 </div></header>
 
 <main id="top">
-<div class="stage"><canvas id="bg" aria-hidden="true"></canvas><div class="ball" aria-hidden="true"><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><radialGradient id="bl-b" cx="38%" cy="30%" r="78%"><stop offset="0" stop-color="#FFF45C"/><stop offset=".5" stop-color="#FFE416"/><stop offset=".85" stop-color="#F7BE00"/><stop offset="1" stop-color="#EE9A00"/></radialGradient><radialGradient id="bl-h" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><clipPath id="bl-c"><circle cx="50" cy="50" r="49"/></clipPath></defs><circle cx="50" cy="50" r="49" fill="url(#bl-b)"/><g clip-path="url(#bl-c)"><ellipse cx="31" cy="21" rx="15" ry="8" transform="rotate(-32 31 21)" fill="url(#bl-h)"/><circle cx="22" cy="60" r="17" fill="url(#bl-h)" opacity=".55"/></g><ellipse cx="38" cy="43" rx="6.6" ry="9.4" transform="rotate(-10 38 43)" fill="#14131a"/><ellipse cx="66" cy="40" rx="6.4" ry="9.2" transform="rotate(-8 66 40)" fill="#14131a"/><path d="M26 57.5C29 74 41 81 55 80C70 79 80.5 70 84.5 58" fill="none" stroke="#161a3a" stroke-width="2.3" stroke-linecap="round"/><path d="M19.5 59L25.5 55 26 62Z" fill="#161a3a"/><path d="M85.5 54.5L91 58.5 83 59.5Z" fill="#161a3a"/></svg></div><div class="wrap">
+<div class="stage"><canvas id="bg" aria-hidden="true"></canvas><button type="button" class="ball" aria-label="Smiley ball. Press it and it squashes and bounces back."><svg viewBox="0 0 100 100" width="100%" height="100%" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="var(--yellow,#F5D51B)" stroke="var(--ink,#1d1d1f)" stroke-width="6"/><g class="bl-face"><g class="bl-eyes"><ellipse cx="35" cy="41" rx="5.2" ry="7.6" fill="var(--ink,#1d1d1f)"/><ellipse cx="65" cy="41" rx="5.2" ry="7.6" fill="var(--ink,#1d1d1f)"/></g><path class="bl-smile" d="M28 60Q50 83 72 60" fill="none" stroke="var(--ink,#1d1d1f)" stroke-width="6" stroke-linecap="round"/></g></svg></button><div class="wrap">
   <div class="hero">
     <h1 aria-label="Hi, I’m Sid, a product designer who likes problems with way too many moving parts.">
       <span class="ln" aria-hidden="true"><span>Hi, I’m Sid, a product designer<br>who likes problems with way too many moving parts.</span></span>
@@ -802,7 +805,7 @@ main#top .intro p{font-weight:450}
 </article>
 
 <footer id="contact"><div class="wrap">
-  <div class="thanks"><h2>Note from Sid</h2><p>Thanks for visiting<svg viewBox="0 0 8 8" width="14" height="14" aria-hidden="true" shape-rendering="crispEdges" style="display:inline-block;width:1em;height:1em;margin-left:.35em;vertical-align:-.12em;fill:currentColor"><path d="M2 0h4v1H2zM1 1h1v1H1zM6 1h1v1H6zM0 2h1v1H0zM2 2h1v1H2zM5 2h1v1H5zM7 2h1v1H7zM0 3h1v1H0zM7 3h1v1H7zM0 4h1v1H0zM2 4h1v1H2zM5 4h1v1H5zM7 4h1v1H7zM0 5h1v1H0zM3 5h2v1H3zM7 5h1v1H7zM1 6h1v1H1zM6 6h1v1H6zM2 7h4v1H2z"/></svg>, I hope you had a good time. If anything sparked your interest, say hello at <a class="mail" href="mailto:vishwasraosiddhesh15@gmail.com">vishwasraosiddhesh15@gmail.com</a></p></div>
+  <div class="thanks"><h2>Note from Sid</h2><p>Thanks for visiting<svg class="foot-ball" viewBox="0 0 100 100" width="14" height="14" aria-hidden="true" style="display:inline-block;width:1em;height:1em;margin-left:.35em;vertical-align:-.14em;overflow:visible"><circle cx="50" cy="50" r="46" fill="var(--yellow,#F5D51B)" stroke="var(--ink,#1d1d1f)" stroke-width="6"/><g class="bl-face"><g class="bl-eyes"><ellipse cx="35" cy="41" rx="5.2" ry="7.6" fill="var(--ink,#1d1d1f)"/><ellipse cx="65" cy="41" rx="5.2" ry="7.6" fill="var(--ink,#1d1d1f)"/></g><path class="bl-smile" d="M28 60Q50 83 72 60" fill="none" stroke="var(--ink,#1d1d1f)" stroke-width="6" stroke-linecap="round"/></g></svg>, I hope you had a good time. If anything sparked your interest, say hello at <a class="mail" href="mailto:vishwasraosiddhesh15@gmail.com">vishwasraosiddhesh15@gmail.com</a></p></div>
   <div class="social"><a href="https://www.linkedin.com/in/siddhesh-vishwasrao-420602151/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="Siddhesh_Vishwasrao_N_CV.pdf" target="_blank" rel="noopener noreferrer">Resume</a></div>
 </div></footer>
 
@@ -962,11 +965,13 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')cl()});})();
 })();
 </script>
 <script id="ball-js">
-/* Smiley ball: drops from behind the header, bounces once on each headline line, then rolls off the last line. Click the headline to replay. */
+/* Smiley ball: drops from behind the header, bounces once on each headline line, rolls off the last line and settles beside the final word.
+   It then stays as a small character: eyes follow the cursor, press it to squash and bounce back. Click the headline to replay the intro. */
 (function(){
   var stage=document.querySelector(".stage"),h1=stage&&stage.querySelector("h1"),ball=stage&&stage.querySelector(".ball");
   if(!stage||!h1||!ball||(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))return;
-  var svg=ball.querySelector("svg"),raf=0,G=2000;
+  var svg=ball.querySelector("svg"),eyes=ball.querySelector(".bl-eyes"),smile=ball.querySelector(".bl-smile");
+  var raf=0,popRaf=0,G=2000,TAU=Math.PI*2,state="idle",rest=null,START_DELAY=1200;
   function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
   function lines(fs){
     var holder=h1.querySelector(".ln > span")||h1,rng=document.createRange(),out=[],sr=stage.getBoundingClientRect();
@@ -979,16 +984,28 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')cl()});})();
     });
     return out;
   }
-  function plan(){
-    var fs=parseFloat(getComputedStyle(h1).fontSize)||36,D=Math.round(fs*1.15),R=D/2,L=lines(fs);
+  function restPos(L,fs,R){
+    var last=L[L.length-1],sw=stage.getBoundingClientRect().width;
+    return {x:clamp(last.right+fs*.2+R,R+4,sw-R-6),y:last.top+fs*1.02-R};
+  }
+  function place(x,y,sx,sy){
+    ball.style.transform="translate("+(x-rest.R).toFixed(1)+"px,"+(y-rest.R).toFixed(1)+"px) scale("+(sx||1).toFixed(3)+","+(sy||1).toFixed(3)+")";
+  }
+  function measure(){
+    var fs=parseFloat(getComputedStyle(h1).fontSize)||36,D=Math.round(fs),R=D/2,L=lines(fs);
     if(!L.length)return null;
     ball.style.width=ball.style.height=D+"px";
+    var p=restPos(L,fs,R);
+    return {fs:fs,D:D,R:R,L:L,x:p.x,y:p.y};
+  }
+  function plan(M){
+    var fs=M.fs,D=M.D,R=M.R,L=M.L;
     var floorY=function(l){return l.top+fs*.3-R};
     var segs=[],t=0,imp=[];
     function add(s){s.t0=t;t+=s.dur;segs.push(s)}
     var x=L[0].left+(L[0].right-L[0].left)*.72,y=floorY(L[0]);
     var d0=Math.sqrt(2*(y+D)/G);
-    add({x0:x,y0:-D,vx:0,vy:0,dur:d0,roll:0});
+    add({x0:x,y0:-D,vx:0,vy:0,dur:d0});
     var vyImp=G*d0,vx=0;
     imp.push({t:t,s:vyImp});
     for(var j=1;j<L.length;j++){
@@ -996,48 +1013,97 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')cl()});})();
       if(L[j].right-3*R<L[j].left+R)tx=(L[j].left+L[j].right)/2;
       var ty=floorY(L[j]),vyR=-.55*vyImp,dt=(-vyR+Math.sqrt(vyR*vyR+2*G*(ty-y)))/G;
       vx=(tx-x)/dt;
-      add({x0:x,y0:y,vx:vx,vy:vyR,dur:dt,roll:0});
+      add({x0:x,y0:y,vx:vx,vy:vyR,dur:dt});
       vyImp=vyR+G*dt;x=tx;y=ty;imp.push({t:t,s:vyImp});
     }
     vx=Math.max(Math.abs(vx),230);
     var vyL=-.45*vyImp,dl=2*Math.abs(vyL)/G;
-    add({x0:x,y0:y,vx:vx,vy:vyL,dur:dl,roll:0});
+    add({x0:x,y0:y,vx:vx,vy:vyL,dur:dl});
     x+=vx*dl;imp.push({t:t,s:Math.abs(vyL)});
-    var edge=L[L.length-1].right+R*.3,dr=Math.max(0,(edge-x)/vx);
+    var last=L[L.length-1],edge=Math.max(x,last.right+R*.15),dr=(edge-x)/vx;
     if(dr>0){add({x0:x,y0:y,vx:vx,vy:0,dur:dr,roll:1});x=edge}
-    var fall=.8;
-    add({x0:x,y0:y,vx:vx,vy:0,dur:fall,roll:0,fade:1});
-    return {segs:segs,imp:imp,total:t,R:R,D:D};
+    /* drop off the end of the line and land beside the last word */
+    var dyF=Math.max(8,M.y-y),df=Math.sqrt(2*dyF/G),vxF=(M.x-x)/df;
+    add({x0:x,y0:y,vx:vxF,vy:0,dur:df,settle:1});
+    var vyI=G*df;imp.push({t:t,s:vyI});
+    var vyB=-Math.max(.5*vyI,250),db=2*Math.abs(vyB)/G;
+    add({x0:M.x,y0:M.y,vx:0,vy:vyB,dur:db,settle:1});
+    imp.push({t:t,s:Math.abs(vyB)});
+    return {segs:segs,imp:imp,total:t};
+  }
+  function setIdle(){
+    state="idle";rest=rest||measure();
+    place(rest.x,rest.y,1,1);
+    svg.style.transform="rotate(0rad)";
+    ball.style.opacity=1;ball.classList.add("rest");
   }
   function run(){
-    cancelAnimationFrame(raf);
-    var P=plan();if(!P){return}
-    var start=performance.now(),theta=0,last=start;
+    cancelAnimationFrame(raf);cancelAnimationFrame(popRaf);
+    var M=measure();if(!M){return}
+    rest=M;state="run";ball.classList.remove("rest");look(0,0,0);
+    var P=plan(M),start=performance.now(),theta=0,last=start,tgt=null;
     ball.style.opacity=1;
     function frame(now){
       var t=(now-start)/1000,s=P.segs,i=0;
-      if(t>=P.total){ball.style.opacity=0;return}
+      if(t>=P.total){theta=0;setIdle();return}
       while(i<s.length-1&&t>=s[i+1].t0)i++;
       var g=s[i],u=t-g.t0,x=g.x0+g.vx*u,y=g.roll?g.y0:g.y0+g.vy*u+.5*G*u*u;
       var dtm=Math.min((now-last)/1000,.05);last=now;
-      theta+=g.vx*dtm/P.R;
+      if(g.settle){
+        if(tgt===null)tgt=Math.round(theta/TAU)*TAU;
+        theta+=(tgt-theta)*Math.min(1,dtm*9);
+      }else theta+=g.vx*dtm/M.R;
       var sx=1,sy=1;
       for(var k=0;k<P.imp.length;k++){
         var tt=t-P.imp[k].t;
         if(tt>0&&tt<.12){var a=Math.min(.2,P.imp[k].s/1100*.16)*Math.sin(Math.PI*tt/.12);sx+=a;sy-=a}
       }
-      ball.style.transform="translate("+(x-P.R).toFixed(1)+"px,"+(y-P.R).toFixed(1)+"px) scale("+sx.toFixed(3)+","+sy.toFixed(3)+")";
+      place(x,y,sx,sy);
       svg.style.transform="rotate("+theta.toFixed(3)+"rad)";
-      ball.style.opacity=g.fade?Math.max(0,1-Math.pow(u/g.dur,2.2)).toFixed(2):1;
       raf=requestAnimationFrame(frame);
     }
     raf=requestAnimationFrame(frame);
   }
+  /* eyes follow the cursor */
+  function look(dx,dy,f){
+    var ex=dx*9*f,ey=dy*9*f;
+    eyes.style.transform="translate("+ex.toFixed(2)+"px,"+ey.toFixed(2)+"px)";
+    smile.style.transform="translate("+(ex*.45).toFixed(2)+"px,"+(ey*.45).toFixed(2)+"px)";
+  }
+  function onMove(e){
+    if(state!=="idle")return;
+    var r=ball.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,dx=e.clientX-cx,dy=e.clientY-cy,d=Math.sqrt(dx*dx+dy*dy)||1;
+    look(dx/d,dy/d,Math.min(1,d/140));
+  }
+  addEventListener("pointermove",onMove,{passive:true});
+  /* press: shrink, then spring back with a small hop */
+  function pop(){
+    if(state!=="idle")return;
+    state="pop";cancelAnimationFrame(popRaf);
+    var start=performance.now();
+    function f(now){
+      var t=(now-start)/1000,s=1,hop=0;
+      if(t<.11){var q=t/.11;s=1-.45*(1-Math.pow(1-q,2))}
+      else{var u=t-.11;s=1-.45*Math.exp(-6.5*u)*Math.cos(17*u);hop=16*Math.exp(-4.5*u)*Math.abs(Math.sin(11*u))}
+      if(t>=.9){setIdle();return}
+      place(rest.x,rest.y-hop,1+(1-s)*.35,s);
+      popRaf=requestAnimationFrame(f);
+    }
+    popRaf=requestAnimationFrame(f);
+  }
+  ball.addEventListener("click",function(e){e.stopPropagation();pop()});
+  /* keep the resting spot right after a resize */
+  var rt=0;
+  function onResize(){
+    clearTimeout(rt);
+    rt=setTimeout(function(){if(state==="idle"&&ball.classList.contains("rest")){var M=measure();if(M){rest=M;setIdle()}}},120);
+  }
+  if("ResizeObserver" in window)new ResizeObserver(onResize).observe(stage);else addEventListener("resize",onResize);
   window.__ballRun=run;
   var ran=false;
   function arm(){
     if(ran)return;ran=true;
-    var go=function(){setTimeout(run,700)};
+    var go=function(){setTimeout(run,START_DELAY)};
     (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(go);
   }
   if("IntersectionObserver" in window){
